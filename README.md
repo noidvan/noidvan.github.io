@@ -44,13 +44,11 @@ Run `python3 -m http.server 8000` from this directory, then open http://localhos
 
 ## Credit
 
-The Agentic Reset Synthesis title comes from `AgenticResetSynthesis-RSS/main.tex`;
-the author list was supplied by Yifan Lin. Its preview uses the latest five-task
-studio rollout from `agentic-locomanip/outputs/studio-five-diagonal-20261117/`,
-including the diagonal shelf transfer.
-The source is resized from 1920 × 1080 to 960 × 540 and compressed as H.264,
-preserving its 50 fps, 7.44-second duration, and 16:9 composition. The poster is
-from 2.5 seconds. Playback is user-controlled; the entry is On Going.
+The Agentic Reset Synthesis title and full author list match
+[the public paper](https://arxiv.org/abs/2612.31359). The ResetBot preview shows
+a Unitree G1 transferring a box between tables. The 800 × 450 H.264 clip uses
+the first 8.32 seconds of `g1-shelf-transfer-camera-30-cropped.MP4` at 25 fps,
+ending after placement and before the robot loses balance. The poster is from 4.12 seconds.
 
 The PATOF title and author order come from `root.tex` in the supplied
 `2026_PATOF.zip` (the author list is commented out in the anonymous manuscript).
@@ -70,7 +68,7 @@ In Submission; the private submission printout and manuscript source are not pub
 The BoT publication details and preview video come from [Bowen Li's website](https://jaraxxus-me.github.io/).
 The [original video](https://jaraxxus-me.github.io/img/headers/bot.mp4) is compressed
 to 800 pixels wide in `res/videos/bot.mp4`, with a still poster in `res/figs/bot.jpg`.
-Playback is user-controlled and does not autoplay. The paper is listed as On Going;
+Playback is user-controlled and does not autoplay. The abbreviated byline retains the equal-contribution stars. The paper is listed as In Submission;
 no public paper or project URL was available when added.
 
 Adapted from [Haozhi Qi's website source](https://github.com/HaozhiQi/haozhiqi.github.io).
@@ -94,3 +92,12 @@ fonts being available on the visitor's platform.
 The Cybflight thumbnail is a resized copy of Figure 1 from the
 [paper](https://arxiv.org/abs/2609.31232), sourced from
 [the arXiv HTML figure](https://arxiv.org/html/2609.31232v1/figures/outdoor-light-trail.jpg).
+
+The EdgeRunner title and author order match [the public paper](https://arxiv.org/abs/2612.29497).
+Its banner extracts the upper overview from Figure 1, excluding the bottom
+hardware experiment strip, preserving the diagram’s proportions. The project
+website link is the URL printed in the paper. It is listed as In Submission.
+
+The [Cybflight night flight](https://youtu.be/awRv8zCM5KA?t=10) and
+[indoor waypoint flight](https://youtu.be/WLtnzOf9400?t=148) previews are silent
+800 × 450 H.264 excerpts. All four videos load on demand and use still posters.

@@ -10,6 +10,7 @@
   <meta name="theme-color" content="#1c1c1e">
   <meta name="color-scheme" content="dark light">
   <script src="res/js/theme.js"></script>
+  <script src="res/js/papers.js" defer></script>
   <link rel="stylesheet" href="res/css/site.css">
 </head>
 <body>
@@ -62,22 +63,35 @@ at CMU on vision-language navigation.</p>
     </section>
 
     <section id="papers" aria-labelledby="papers-heading">
-      <h2 id="papers-heading">Papers</h2>
-      <article class="paper" aria-labelledby="ars-title">
+      <div class="papers-header">
+        <h2 id="papers-heading">Papers</h2>
+        <div class="paper-filters" role="group" aria-label="Filter papers by topic" hidden>
+          <button type="button" data-topic="all" aria-pressed="true">All</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-topic="humanoid" aria-pressed="false">Humanoid</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-topic="racing" aria-pressed="false">Autonomous Drone Racing</button>
+        </div>
+      </div>
+      <article class="paper" data-topic="humanoid" aria-labelledby="ars-title">
         <div class="paper-image">
-          <video controls muted loop playsinline preload="none" poster="res/figs/agentic-reset-synthesis.jpg" width="960" height="540"
-                 aria-label="Agentic Reset Synthesis preview showing five humanoid manipulation tasks">
+          <video controls muted loop playsinline preload="none" poster="res/figs/agentic-reset-synthesis.jpg" width="800" height="450"
+                 aria-label="ResetBot demonstration of a Unitree G1 moving a box from one table to another">
             <source src="res/videos/agentic-reset-synthesis.mp4" type="video/mp4">
             <a href="res/videos/agentic-reset-synthesis.mp4">Watch the Agentic Reset Synthesis preview</a>
           </video>
         </div>
         <div class="paper-details">
           <h3 id="ars-title">Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis</h3>
-          <p><strong>Yifan Lin</strong>, Bowen Li, et al., Wenshan Wang, Sebastian Scherer</p>
-          <p>On Going</p>
+          <p><strong>Yifan Lin</strong>, Bowen Li, Ziyong Ma, Patrick Yin, Wenshan Wang, Sebastian Scherer</p>
+          <p>In Submission</p>
+          <p class="paper-links">
+            <a href="https://arxiv.org/pdf/2612.31359" target="_blank" rel="noopener noreferrer">Paper</a>
+            / <a href="https://www.yifanl.com/ResetBot/" target="_blank" rel="noopener noreferrer">Website</a>
+          </p>
         </div>
       </article>
-      <article class="paper" aria-labelledby="bot-title">
+      <article class="paper" data-topic="humanoid" aria-labelledby="bot-title">
         <div class="paper-image">
           <video controls muted loop playsinline preload="none" poster="res/figs/bot.jpg" width="800" height="450"
                  aria-label="Body-of-Thought research preview">
@@ -88,10 +102,25 @@ at CMU on vision-language navigation.</p>
         <div class="paper-details">
           <h3 id="bot-title">Body-of-Thought: Agentic Physical Reasoning for Whole-Body Intelligence</h3>
           <p>Bowen Li<sup>*</sup>, Ziyong Ma<sup>*</sup>, <strong>Yifan Lin</strong><sup>*</sup>, et al., Guanya Shi, Sebastian Scherer</p>
-          <p>On Going</p>
+          <p>In Submission</p>
         </div>
       </article>
-      <article class="paper" aria-labelledby="fastnmpc-title">
+      <article class="paper" data-topic="humanoid" aria-labelledby="edgerunner-title">
+        <a class="paper-image" href="https://arxiv.org/abs/2612.29497" target="_blank" rel="noopener noreferrer">
+          <img src="res/figs/edgerunner.png" width="1016" height="454" loading="lazy"
+               alt="EdgeRunner overview: programmatic graph exploration, targeted reinforcement learning, and skill composition">
+        </a>
+        <div class="paper-details">
+          <h3 id="edgerunner-title">Targeted Reinforcement Learning via Agentic Programmatic Exploration</h3>
+          <p>Bowen Li, Ziyong Ma, Matteo Merler, Yichao Liang, <strong>Yifan Lin</strong>, Qianwei Wang, Sebastian Scherer, Ruwan Wickramarachchi, Jonathan Francis, Tom Silver</p>
+          <p>In Submission</p>
+          <p class="paper-links">
+            <a href="https://arxiv.org/abs/2612.29497" target="_blank" rel="noopener noreferrer">Paper</a>
+            / <a href="https://jaraxxus-me.github.io/EdgeRunner/" target="_blank" rel="noopener noreferrer">Website</a>
+          </p>
+        </div>
+      </article>
+      <article class="paper" data-topic="racing" aria-labelledby="fastnmpc-title">
         <div class="paper-image">
           <img src="res/figs/fastnmpc.png" width="800" height="450" loading="lazy"
                alt="Orange-propeller experimental quadrotor with an STM32H743 flight-controller inset in the upper-right corner">
@@ -102,11 +131,14 @@ at CMU on vision-language navigation.</p>
           <p>In Submission</p>
         </div>
       </article>
-      <article class="paper" aria-labelledby="cybflight-title">
-        <a class="paper-image" href="https://arxiv.org/abs/2609.31232" target="_blank" rel="noopener noreferrer">
-          <img src="res/figs/cybflight.jpg" width="800" height="450" loading="lazy"
-               alt="Cybflight drone light trails during an outdoor Split-S maneuver">
-        </a>
+      <article class="paper" data-topic="racing" aria-labelledby="cybflight-title">
+        <div class="paper-image">
+          <video controls muted loop playsinline preload="none" poster="res/figs/cybflight.jpg" width="800" height="450"
+                 aria-label="Cybflight outdoor night flight">
+            <source src="res/videos/cybflight.mp4" type="video/mp4">
+            <a href="res/videos/cybflight.mp4">Watch the Cybflight outdoor night flight preview</a>
+          </video>
+        </div>
         <div class="paper-details">
           <h3 id="cybflight-title">Cybflight: An Embedded Rust Autopilot for Aerial Robotics Research</h3>
           <p><strong>Yifan Lin</strong>, Chao Qin, H. S. Helson Go, Hugh H.-T. Liu</p>
@@ -118,7 +150,7 @@ at CMU on vision-language navigation.</p>
           </p>
         </div>
       </article>
-      <article class="paper" aria-labelledby="acdc-title">
+      <article class="paper" data-topic="cinematography" aria-labelledby="acdc-title">
         <a class="paper-image" href="https://arxiv.org/abs/2509.16176" target="_blank" rel="noopener noreferrer">
           <img src="res/figs/acdc.png" width="1088" height="612" loading="lazy"
                alt="ACDC hardware-in-the-loop flight: matching trajectories in the physical arena and virtual kitchen, with five corresponding camera views">
@@ -133,7 +165,7 @@ at CMU on vision-language navigation.</p>
           </p>
         </div>
       </article>
-      <article class="paper" aria-labelledby="patof-title">
+      <article class="paper" data-topic="racing" aria-labelledby="patof-title">
         <a class="paper-image" href="https://arxiv.org/pdf/2603.04305" target="_blank" rel="noopener noreferrer">
           <img src="res/figs/patof.jpg" width="800" height="450" loading="lazy"
                alt="Composite of quadrotor flight through an indoor obstacle course for perception-aware planning experiments">
@@ -147,11 +179,14 @@ at CMU on vision-language navigation.</p>
           </p>
         </div>
       </article>
-      <article class="paper" aria-labelledby="time-optimal-title">
-        <a class="paper-image" href="https://doi.org/10.1177/02783649261480153" target="_blank" rel="noopener noreferrer">
-          <img src="res/figs/time-optimal-split-s.jpg" width="800" height="450" loading="lazy"
-               alt="Red drone light trails tracing a Split-S trajectory in an indoor motion capture room">
-        </a>
+      <article class="paper" data-topic="racing" aria-labelledby="time-optimal-title">
+        <div class="paper-image">
+          <video controls muted loop playsinline preload="none" poster="res/figs/time-optimal-split-s.jpg" width="800" height="450"
+                 aria-label="Indoor quadrotor flight with onboard and external camera views, trajectory, and speed">
+            <source src="res/videos/time-optimal.mp4" type="video/mp4">
+            <a href="res/videos/time-optimal.mp4">Watch the indoor waypoint flight</a>
+          </video>
+        </div>
         <div class="paper-details">
           <h3 id="time-optimal-title">Time Optimal Quadrotor Maneuver: From Optimality Analysis to Trajectory Planning</h3>
           <p>Chao Qin, Jingxiang Chen, <strong>Yifan Lin</strong>, Abhishek Goudar, Angela P. Schoellig, Hugh H.-T. Liu</p>
