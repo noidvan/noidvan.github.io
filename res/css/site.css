@@ -109,6 +109,7 @@ main section { margin-bottom: 40px; }
 ul { margin-top: 0; padding-left: 1.5rem; }
 ul:empty { margin-bottom: 1rem; }
 .placeholder { color: var(--secondary); }
+.research-list li + li { margin-top: 8px; }
 .awards-list li + li { margin-top: 12px; }
 .papers-header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 32px; margin-bottom: 6px; }
 .papers-header h2 { margin: 0; }
@@ -147,6 +148,7 @@ footer { padding-block: 8px 32px; text-align: center; color: var(--secondary); f
   .profile { grid-template-columns: 1fr; gap: 24px; padding-block: 24px 36px; }
   .portrait img { width: 176px; max-width: 100%; margin-inline: 0; }
   h1 { font-size: 2rem; }
+  #research p, #research li { text-wrap: pretty; }
   .paper { grid-template-columns: 1fr; gap: 16px; padding-top: 12px; }
   .paper-image { width: 100%; max-width: 480px; }
   .paper:not([hidden]) ~ .paper { margin-top: 24px; }
