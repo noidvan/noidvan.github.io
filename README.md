@@ -65,11 +65,13 @@ image without padding. This illustrative thumbnail is not an unaltered research 
 The entry is listed as
 In Submission; the private submission printout and manuscript source are not published.
 
-The BoT publication details and preview video come from [Bowen Li's website](https://jaraxxus-me.github.io/).
+The BoT title matches [the public paper](https://arxiv.org/abs/2612.37604),
+which links to the [project website](https://jaraxxus-me.github.io/BoTBench/).
+The abbreviated byline retains the equal-contribution stars. The paper is listed as In Submission.
+The preview comes from [Bowen Li's website](https://jaraxxus-me.github.io/).
 The [original video](https://jaraxxus-me.github.io/img/headers/bot.mp4) is compressed
 to 800 pixels wide in `res/videos/bot.mp4`, with a still poster in `res/figs/bot.jpg`.
-Playback is user-controlled and does not autoplay. The abbreviated byline retains the equal-contribution stars. The paper is listed as In Submission;
-no public paper or project URL was available when added.
+Playback is user-controlled and does not autoplay.
 
 Adapted from [Haozhi Qi's website source](https://github.com/HaozhiQi/haozhiqi.github.io).
 
